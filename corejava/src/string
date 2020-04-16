@@ -1,0 +1,9 @@
+ 1.String and string buffer final classes
+ 2.String s1="rathan"
+ 	String s2=new String ("rathan");
+ 	StringBuffer b=new StringBuffer("rathan");
+ Scp==not allowed duplicate Objects
+ heapmemory==
+ 
+( ==)checking reference Objects 
+======================================================
