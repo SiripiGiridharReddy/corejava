@@ -7,14 +7,19 @@ import java.util.Map.Entry;
 
 public class MapExample {
 	public static void main(String[] args) {
-		Map<String, Object> map = new HashMap<>();
+		Map<Object, String> map = new HashMap<>();
 		System.out.println(map.hashCode());
-		map.put("biri",  new Employee(67, "giri"));
-		map.put("balu",  new Employee(69,"markonda"));
-		for(Entry<String, Object> map1:map.entrySet())
+		Employee e1=new Employee(23, "Giri");
+		Employee e2=new Employee(23, "Giri");
+		Employee e3=new Employee(23, "Giri");
+		map.put( e1,"1");
+		map.put( e2,"1");
+		map.put( e3,"1");
+		
+		for(Entry<Object, String> map1:map.entrySet())
 		{
 			map1.getKey();
-			System.out.println(map1.getValue().toString());
+			System.out.println(map1.getKey().toString());
 		}
 	}
 }
