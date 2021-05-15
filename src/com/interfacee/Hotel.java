@@ -9,6 +9,8 @@ public interface Hotel {
 	public abstract int menu(int mutton,int chicken);
 	
 	void printhtlstatement();
+	
+	void menu();
 	 
 
 }
