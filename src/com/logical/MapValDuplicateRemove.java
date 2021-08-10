@@ -18,8 +18,15 @@ public class MapValDuplicateRemove {
 		map.put("Bracco", "Luka");
 		map.put("Stradivari", "Antonio");
 
+		System.out.println("Iterate Map objects");
+		
+		for (Map.Entry<String, String> st : map.entrySet()) {
+			
+			System.out.println(st.getKey()+","+st.getValue());
+		}
+		
 		System.out.println("Before"+map);
-		//removeTheFirstNameDuplicates(map);
+		
 		
 		Set<String> setVal = new HashSet<>();
 		
