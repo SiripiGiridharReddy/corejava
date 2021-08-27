@@ -1,4 +1,4 @@
-package com.hcl.atma.accentr;
+package com.logical;
 
 public class PalindromeExample{  
 	 public static void main(String args[]){  

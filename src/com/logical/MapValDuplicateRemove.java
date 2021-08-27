@@ -1,4 +1,4 @@
-package com.hcl.atma.accentr;
+package com.logical;
 
 import java.util.HashMap;
 import java.util.HashSet;
