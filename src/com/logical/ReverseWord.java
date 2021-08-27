@@ -12,11 +12,12 @@ public class ReverseWord {
 			}
 			reverseString = reverseString + reverseWord + " ";
 		}
-//		System.out.println(inputString);
+		// System.out.println(inputString);
 		System.out.println(reverseString);
 	}
+
 	public static void main(String[] args) {
-		ReverseWord rs=new ReverseWord();
+		ReverseWord rs = new ReverseWord();
 		rs.reverseEachWordOfString("giri welcome  to chenai");
 	}
 }
