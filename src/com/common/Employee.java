@@ -1,10 +1,14 @@
 package com.common;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class Employee {
 
 	private int empId;
 	private String empName;
 	private double empSal;
+	
 	public Employee(int empId, String empName, double empSal) {
 		this.empId = empId;
 		this.empName = empName;
@@ -44,26 +48,39 @@ public class Employee {
 		result = prime * result + (int) (temp ^ (temp >>> 32));
 		return result;
 	}
-//	@Override
-//	public boolean equals(Object obj) {
-//		if (this == obj)
-//			return true;
-//		if (obj == null)
-//			return false;
-//		if (getClass() != obj.getClass())
-//			return false;
-//		Employee other = (Employee) obj;
-//		if (empId != other.empId)
-//			return false;
-//		if (empName == null) {
-//			if (other.empName != null)
-//				return false;
-//		} else if (!empName.equals(other.empName))
-//			return false;
-//		if (Double.doubleToLongBits(empSal) != Double.doubleToLongBits(other.empSal))
-//			return false;
-//		return true;
-//	}
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Employee other = (Employee) obj;
+		if (empId != other.empId)
+			return false;
+		if (empName == null) {
+			if (other.empName != null)
+				return false;
+		} else if (!empName.equals(other.empName))
+			return false;
+		if (Double.doubleToLongBits(empSal) != Double.doubleToLongBits(other.empSal))
+			return false;
+		return true;
+	}
 	
+
+	public List<Employee> getEmployeeDetails(){
+		List<Employee> l=new ArrayList<Employee>();
+		Employee emp2=new Employee(66, "giri", 1290);
+		Employee emp=new Employee(11, "hari", 4990);
+		Employee emp1=new Employee(44, "balu", 7677);
+		Employee emp3=new Employee(13, "Ram", 5455);
+		l.add(emp);
+		l.add(emp1);
+		l.add(emp2);
+		l.add(emp3);
+		return l;
+	}
 	
 }
