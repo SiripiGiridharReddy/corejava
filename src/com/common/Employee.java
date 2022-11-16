@@ -7,13 +7,18 @@ public class Employee {
 
 	private int empId;
 	private String empName;
-	private double empSal;
+	private int empSal;
 	
-	public Employee(int empId, String empName, double empSal) {
+	public Employee(int empId, String empName, int empSal) {
 		this.empId = empId;
 		this.empName = empName;
 		this.empSal = empSal;
 	}
+//	public Employee(int empId2, String empName2, int empSal2) {
+//		this.empId = empId2;
+//		this.empName = empName2;
+//		this.empSal = empSal2;
+//	}
 	public int getEmpId() {
 		return empId;
 	}
@@ -26,10 +31,10 @@ public class Employee {
 	public void setEmpName(String empName) {
 		this.empName = empName;
 	}
-	public double getEmpSal() {
+	public int getEmpSal() {
 		return empSal;
 	}
-	public void setEmpSal(double empSal) {
+	public void setEmpSal(int empSal) {
 		this.empSal = empSal;
 	}
 	@Override
@@ -76,10 +81,12 @@ public class Employee {
 		Employee emp=new Employee(11, "hari", 4990);
 		Employee emp1=new Employee(44, "balu", 7677);
 		Employee emp3=new Employee(13, "Ram", 5455);
+		Employee emp4=new Employee(54, "OM", 656753);
 		l.add(emp);
 		l.add(emp1);
 		l.add(emp2);
 		l.add(emp3);
+		l.add(emp4);
 		return l;
 	}
 	

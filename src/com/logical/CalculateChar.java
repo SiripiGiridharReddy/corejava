@@ -9,8 +9,6 @@ public class CalculateChar {
 		Map<Character, Integer> charMap = new HashMap<Character, Integer>();
 		char[] arr = str.toCharArray();
 		for (char value : arr) {
-			// charMap.put(value,
-			// (charMap.get(value) == null ? 1 : (charMap.get(value) + 1)));
 			if (charMap.containsKey(value)) {
 				charMap.put(value, charMap.get(value) + 1);
 			} else {
