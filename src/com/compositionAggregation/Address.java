@@ -6,7 +6,7 @@ public class Address {
     public Address(String street, String city, String state, String zip, String countrys) {    
         this.city = city;    
         this.state = state;    
-        this.country = country;  
+        this.country = countrys;  
         this.street = street;    
         this.zip = zip;    
     }    
