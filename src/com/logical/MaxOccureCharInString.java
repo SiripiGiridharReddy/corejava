@@ -7,51 +7,37 @@ import java.util.Map;
 
 public class MaxOccureCharInString {
 
-	    static String testcase1 = "Hello! Are you all fine? What are u doing today? Hey Guyz,Listen! I have a plan for today.";
+	static String testcase1 = "Hello! Are you all fifne? What are u doiiiiiiiiiiiiiiiiiing today? Hey Guyz,Listen! I have a plan for today.";
 
-	    public static void main(String[] args) {
-	    	MaxOccureCharInString test = new MaxOccureCharInString();
-	        List<Character> result = test.maximumOccurringChars(testcase1, true);
-	        System.out.println(result);
-	    }
+	public static void main(String[] args) {
+		MaxOccureCharInString test = new MaxOccureCharInString();
+		List<Character> result = test.maximumOccurringChars(testcase1, true);
+		System.out.println(result);
+	}
+	public List<Character> maximumOccurringChars(String str, Boolean skipSpaces) {
+		Map<Character, Integer> map = new HashMap<>();
+		List<Character> occurrences = new ArrayList<>();
+		int maxOccurring = 0;
 
+		char[] charArray = str.toCharArray();
+		for (char c : charArray) {
+//			if (skipSpaces && c == ' ')      // skips spaces if needed
+//				continue;
+			map.put(c, map.get(c)==null?1:map.get(c)+1);
 
-//	    public List<Character> maximumOccurringChars(String str) {
-//	        return maximumOccurringChars(str, false);
-//	    }
+			if (map.get(c) > maxOccurring) {
+				maxOccurring = map.get(c);         // saves max occurring
+			}
+		}
 
-	    // set skipSpaces true if you want to skip spaces
-	    public List<Character> maximumOccurringChars(String str, Boolean skipSpaces) {
-	        Map<Character, Integer> map = new HashMap<>();
-	        List<Character> occurrences = new ArrayList<>();
-	        int maxOccurring = 0;
+		// finds all characters with maxOccurring and adds it to occurrences List
+		for (Map.Entry<Character, Integer> entry : map.entrySet()) {
+			if (entry.getValue() == maxOccurring) {
+				occurrences.add(entry.getKey());
+			}
+		}
 
-	        // creates map of all characters
-	        for (int i = 0; i < str.length(); i++) {
-	            char ch = str.charAt(i);
+		return occurrences;
+	}
 
-	            if (skipSpaces && ch == ' ')      // skips spaces if needed
-	                continue;
-
-	            if (map.containsKey(ch)) {
-	                map.put(ch, map.get(ch) + 1);
-	            } else {
-	                map.put(ch, 1);
-	            }
-
-	            if (map.get(ch) > maxOccurring) {
-	                maxOccurring = map.get(ch);         // saves max occurring
-	            }
-	        }
-
-	        // finds all characters with maxOccurring and adds it to occurrences List
-	        for (Map.Entry<Character, Integer> entry : map.entrySet()) {
-	            if (entry.getValue() == maxOccurring) {
-	                occurrences.add(entry.getKey());
-	            }
-	        }
-
-	        return occurrences;
-	    }
-	
 }

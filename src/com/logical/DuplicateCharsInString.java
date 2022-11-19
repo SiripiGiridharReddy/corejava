@@ -12,13 +12,7 @@ public class DuplicateCharsInString {
 		char[] chrs = str.toCharArray();
 
 		for (Character ch : chrs) {
-
 			dupMap.put(ch, dupMap.get(ch) == null ? 1 : (dupMap.get(ch) + 1));
-			// if(dupMap.containsKey(ch)){
-			// dupMap.put(ch, dupMap.get(ch)+1);
-			// } else {
-			// dupMap.put(ch, 1);
-			// }
 		}
 		Set<Character> keys = dupMap.keySet();
 		for (Character ch : keys) {
