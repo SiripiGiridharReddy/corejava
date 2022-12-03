@@ -5,12 +5,12 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class MaxOccureCharInString {
+public class MaxRepeatedCharInString {
 
 	static String testcase1 = "Hello! Are you all fifne? What are u doiiiiiiiiiiiiiiiiiing today? Hey Guyz,Listen! I have a plan for today.";
 
 	public static void main(String[] args) {
-		MaxOccureCharInString test = new MaxOccureCharInString();
+		MaxRepeatedCharInString test = new MaxRepeatedCharInString();
 		List<Character> result = test.maximumOccurringChars(testcase1, true);
 		System.out.println(result);
 	}
@@ -21,8 +21,8 @@ public class MaxOccureCharInString {
 
 		char[] charArray = str.toCharArray();
 		for (char c : charArray) {
-//			if (skipSpaces && c == ' ')      // skips spaces if needed
-//				continue;
+			if (skipSpaces && c == ' ')      // skips spaces if needed
+				continue;
 			map.put(c, map.get(c)==null?1:map.get(c)+1);
 
 			if (map.get(c) > maxOccurring) {

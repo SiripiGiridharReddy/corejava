@@ -12,6 +12,9 @@ public class DuplicateCharsInString {
 		char[] chrs = str.toCharArray();
 
 		for (Character ch : chrs) {
+			if(ch==' ') {
+				continue;
+			}
 			dupMap.put(ch, dupMap.get(ch) == null ? 1 : (dupMap.get(ch) + 1));
 		}
 		Set<Character> keys = dupMap.keySet();
@@ -24,6 +27,6 @@ public class DuplicateCharsInString {
 
 	public static void main(String a[]) {
 		DuplicateCharsInString dcs = new DuplicateCharsInString();
-		dcs.findDuplicateChars("Java2Novice");
+		dcs.findDuplicateChars("Java2Novice   bbbbnnnnn      ");
 	}
 }
