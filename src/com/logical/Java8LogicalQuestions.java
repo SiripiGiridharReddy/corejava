@@ -10,6 +10,8 @@ import java.util.Set;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
+import com.common.Employee;
+
 public class Java8LogicalQuestions {
 
 	public static void main(String[] args) {
@@ -61,6 +63,8 @@ public class Java8LogicalQuestions {
 		listOfChar.stream().filter(sp->sp!=' ').forEach(ia1->dumap.put(ia1, dumap.get(ia1)==null?1:dumap.get(ia1)+1));
 		dumap.entrySet().stream().filter(i->i.getValue()>1).forEach(entry->System.out.println(entry.getKey()+"--"+entry.getValue()));
 
+		//highest salary from employee. --skip(0) option when we do highest ,2nd highest then need to write skip.
+		Employee employee = Employee.getEmployeeDetails().stream().sorted(Comparator.comparingDouble(Employee::getEmpSal).reversed()).skip(0).findFirst().get();
 
 	}
 

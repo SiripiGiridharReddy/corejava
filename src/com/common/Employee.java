@@ -75,7 +75,7 @@ public class Employee {
 	}
 	
 
-	public List<Employee> getEmployeeDetails(){
+	public static List<Employee> getEmployeeDetails(){
 		List<Employee> l=new ArrayList<Employee>();
 		Employee emp2=new Employee(66, "giri", 1290);
 		Employee emp=new Employee(11, "hari", 4990);

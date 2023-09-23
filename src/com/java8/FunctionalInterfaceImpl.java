@@ -12,7 +12,7 @@ public class FunctionalInterfaceImpl implements FunctionalIn {
 		System.out.println("calclu");
 		return 0;
 	}
-
+//added something
 	public static void main(String[] args) {
 
 		FunctionalInterfaceImpl f=new FunctionalInterfaceImpl();
