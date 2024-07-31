@@ -6,6 +6,7 @@ public abstract class Employee {
 
 	public Employee(int empId, String empName) {
 		this.empId = empId;
+		System.out.println("parent employee");
 		this.empName = empName;
 	}
 }

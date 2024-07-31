@@ -10,16 +10,16 @@ public class MapEmployee {
 		Integer i1 = new Integer(10);
 		System.out.println(i.hashCode());
 		System.out.println(i1.hashCode());
-		Map<Integer, String> inMap = new HashMap<>();
-		inMap.put(i, "giri");
-		inMap.put(i1, "giri1");
-		System.out.println(inMap.size());
+//		Map<Integer, String> inMap = new HashMap<>();
+//		inMap.put(i, "giri");
+//		inMap.put(i1, "giri1");
+//		System.out.println(inMap.size());
 
 		// here allowing duplicate data to map object
 		// I don't want to allow duplicate data to map object.
 		// i want to make map size=1
 		Employee e = new Employee(1200, "giri");
-		Employee e1 = new Employee(1200, "giri");
+		Employee e1 = new Employee(1201, "giri");
 		System.out.println(e.hashCode());
 		System.out.println(e1.hashCode());
 		System.out.println(e==e1);

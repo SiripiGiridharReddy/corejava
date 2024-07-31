@@ -10,6 +10,7 @@ class Parent {
 
 public class ChildClass_Override extends Parent {
 
+	@Override
 	protected void calculate(int i, int j) {
 		System.out.println("multiplication="+ i*j);
 	}
