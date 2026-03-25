@@ -25,19 +25,19 @@ public class Array1
 		list.add(89.99);
 		list.add("giri");
 		list.add(s);
-//		System.out.println(list);
-		
+		//		System.out.println(list);
+
 		Iterator<Object> p=list.iterator();
 		p.hasNext();
 		{
-	Object o=p.next();
-	Integer s1=(Integer)o;
-	System.out.println(s1);
-	
+			Object o=p.next();
+			Integer s1=(Integer)o;
+			System.out.println(s1);
+
 		}
-		
-		
-		
+
+
+
 		/*for (Object o : list)
 		{
 			if (o instanceof Integer)
@@ -49,8 +49,8 @@ public class Array1
 			}
 
 		}*/
-//		ListIterator it1 = list.listIterator();
-/*
+		//		ListIterator it1 = list.listIterator();
+		/*
 		while (it.hasNext())
 		{
 			Object o = it.next();

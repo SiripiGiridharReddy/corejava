@@ -1,7 +1,5 @@
 package com.immutable;
 
-import com.compositionAggregation.Address;
-
 public final class FewMemberAreMutable {
 
 	private final String firstName;
