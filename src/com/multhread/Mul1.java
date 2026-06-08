@@ -21,7 +21,7 @@ public class Mul1
 	{
 		MyThread t=new MyThread();
 		t.start();
-		System.out.println(Thread.currentThread());
+		System.out.println("Current thread=="+Thread.currentThread());
 		for (int i = 0; i < 3; i++)
 		{
 			System.out.println("main");

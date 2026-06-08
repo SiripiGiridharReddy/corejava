@@ -2,25 +2,25 @@ package com.multhread;
 
 public class Mul10
 {
-public static void main(String[] args)
-{
-	Thread t=new Thread()
+	public static void main(String[] args)
 	{
-		@Override
-		public void run()
+		Thread t=new Thread()
 		{
-			System.out.println("first run");
-		}
-		
-	};
-	t.start();
-Thread tq=new Thread()
-{
-	public void run() 
-	{
-	System.out.println("second run");	
+			@Override
+			public void run()
+			{
+				System.out.println("first run");
+			}
+
+		};
+		t.start();
+		Thread tq=new Thread()
+		{
+			public void run() 
+			{
+				System.out.println("second run");	
+			}
+		};
+		tq.start();
 	}
-	};
-	tq.start();
-}
 }
