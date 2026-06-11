@@ -1,3 +1,4 @@
+package com.clonable;
 
 public class CloneEx implements Cloneable{
 
